@@ -76,9 +76,6 @@ A collaborative task management app (TypeScript), and a small Python server that
 **AI-Native BRD Generation with Traceability, Conflict Detection and Quality Scoring**
 Finalist, IEEE IES Generative AI Challenge 2026 · Presented at IEEE IRAI 2026, Melbourne, Australia. I designed the evaluations: few-shot prompting reached 0.846 macro-F1 against 0.404 for a fine-tuned DistilBERT, and I annotated 3,462 sentences to measure requirement recall. I also reported a negative result: the automated quality scorer did not correlate with expert ratings.
 
-**Optimizing Crop Yield via ML-Based Soil Nutrient (NPK) Prediction** *(2025 to present)*
-Regression and ensemble models that estimate soil NPK from temperature, humidity, rainfall and pH. Supervised by Dr. Geetanjali Bhola.
-
 ---
 
 ## Recognition
